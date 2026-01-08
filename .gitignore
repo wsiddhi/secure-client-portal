@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.idea/
+.vscode/
+node_modules/
+vendor/
+wp/
+wp-content/uploads/
